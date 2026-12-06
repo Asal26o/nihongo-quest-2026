@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#30245e">
+  <meta name="description" content="Nihongo Quest - بازی رنگارنگ برای یادگیری واژگان ژاپنی">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Nihongo Quest 🌸</title>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand"><div class="mark">🌸</div><div><h1>Nihongo Quest</h1><p>にほんご · ماجراجویی ژاپنی تو</p></div></div>
+    <div class="stats">
+      <div><strong id="xp">0</strong><small>⭐ XP</small></div>
+      <div><strong id="level">1</strong><small>🏆 Level</small></div>
+      <div><strong id="count">8</strong><small>📚 کلمه</small></div>
+    </div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <p class="progress-label" id="progressLabel">پیشرفت مرحله 1 · 0/50 XP</p>
+  </header>
+
+  <main>
+    <section class="welcome"><h2>いらっしゃい！ 👋</h2><p>هر روز چند کلمه ژاپنی یاد بگیر و مرحله‌هات رو بالا ببر.</p></section>
+    <nav class="modes" aria-label="حالت‌های بازی">
+      <button data-mode="flash" class="mode active">🃏<span>فلش‌کارت</span></button>
+      <button data-mode="quiz" class="mode">🎯<span>چهارگزینه‌ای</span></button>
+      <button data-mode="match" class="mode">🧩<span>وصل‌کردنی</span></button>
+      <button data-mode="type" class="mode">⌨️<span>تایپ ژاپنی</span></button>
+      <button data-mode="review" class="mode">🔁<span>مرور اشتباهات</span></button>
+      <button data-mode="add" class="mode">✏️<span>افزودن کلمه</span></button>
+    </nav>
+    <section id="game" class="panel" aria-live="polite"></section>
+  </main>
+  <footer>がんばって！ 🌸 <small>Keep learning, one word at a time.</small></footer>
+  <script src="./app.js"></script>
+</body>
+</html>
